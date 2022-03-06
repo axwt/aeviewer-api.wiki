@@ -1,4 +1,4 @@
-<img src="https://dash.aescripts.com/media/catalog/product/f/o/formats-preview_2.png" width="55%">
+<img src="https://dash.aescripts.com/media/catalog/product/f/o/formats-preview_2.png" width="65%">
 
 # What is Aeviewer?
 
